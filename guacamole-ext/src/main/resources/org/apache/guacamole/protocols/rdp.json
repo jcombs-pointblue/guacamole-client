@@ -43,7 +43,7 @@
                 {
                     "name"    : "auth-pkg",
                     "type"    : "ENUM",
-                    "options" : [ "", "ntlm", "kerberos"]
+                    "options" : [ "", "kerberos", "ntlm" ]
                 },
                 {
                     "name"    : "kdc-url",
